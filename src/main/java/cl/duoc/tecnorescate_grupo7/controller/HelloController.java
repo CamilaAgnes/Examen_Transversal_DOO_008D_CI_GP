@@ -1,4 +1,4 @@
-package cl.duoc.tecnorescate_grupo7;
+package cl.duoc.tecnorescate_grupo7.controller;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
