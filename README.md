@@ -1,6 +1,6 @@
 ## TecnoRescate_Grupo7
 
-**Integrantes:** Camila Irruarrizaga & Gabriel Parraguez
+**Integrantes:** Camila Irruarrizaga 
 
 - Proyecto DSY1102 - JavaFX + Maven
 - Requisito: JDK 21 (Eclipse Temurin 21)
