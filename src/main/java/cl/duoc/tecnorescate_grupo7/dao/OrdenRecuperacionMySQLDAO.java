@@ -64,7 +64,10 @@ public class OrdenRecuperacionMySQLDAO implements OrdenRecuperacionDAO {
                 ps.setInt(4, o.getCantidadEquipos());
                 ps.setString(5, o.getEstado());
                 ps.setString(6, o.getSolicitante().getCodigo());
-                ps.executeUpdate();
+                int filas = ps.executeUpdate();
+                if (filas == 0) {
+                    throw new SQLException("No se registró la solicitud.");
+                }
                 try (ResultSet rs = ps.getGeneratedKeys()) {
                     if (rs.next()) {
                         idGenerado = rs.getInt(1);
@@ -115,7 +118,10 @@ public class OrdenRecuperacionMySQLDAO implements OrdenRecuperacionDAO {
                 ps.setString(3, o.getEstado());
                 ps.setString(4, o.getSolicitante().getCodigo());
                 ps.setInt(5, o.getId());
-                ps.executeUpdate();
+                int filas = ps.executeUpdate();
+                if (filas == 0) {
+                    throw new SQLException("La solicitud no existe.");
+                }
             }
 
             if (o instanceof RecuperacionDisco d) {
@@ -150,7 +156,10 @@ public class OrdenRecuperacionMySQLDAO implements OrdenRecuperacionDAO {
         try (Connection conn = ConexionBD.obtenerConexion();
              PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setInt(1, id);
-            ps.executeUpdate();
+            int filas = ps.executeUpdate();
+            if (filas == 0) {
+                throw new SQLException("La solicitud no existe.");
+            }
         } catch (SQLException e) {
             throw new PersistenciaException("Error al eliminar la solicitud: " + e.getMessage());
         }

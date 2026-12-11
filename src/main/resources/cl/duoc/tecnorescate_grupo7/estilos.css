@@ -1,0 +1,83 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f9;
+}
+
+.encabezado {
+    -fx-background-color: #1f3b57;
+    -fx-padding: 15 20;
+}
+
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.titulo-formulario {
+    -fx-text-fill: #1f3b57;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.panel-formulario {
+    -fx-background-color: white;
+    -fx-padding: 20;
+}
+
+.seccion {
+    -fx-text-fill: #1f3b57;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.table-view .column-header {
+    -fx-background-color: #2f6690;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+}
+
+.boton-principal {
+    -fx-background-color: #2f6690;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #1f3b57;
+}
+
+.boton-peligro {
+    -fx-background-color: #c0392b;
+    -fx-text-fill: white;
+}
+
+.barra-mensaje {
+    -fx-background-color: #e8f5e9;
+    -fx-border-color: #a5d6a7;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 10 20;
+}
+
+.mensaje {
+    -fx-font-weight: bold;
+}
+
+.total {
+    -fx-text-fill: #1f3b57;
+    -fx-font-weight: bold;
+}
+
+.error {
+    -fx-text-fill: #c0392b;
+    -fx-font-weight: bold;
+}

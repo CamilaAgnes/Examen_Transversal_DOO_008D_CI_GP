@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefWidth="420.0" spacing="8.0" styleClass="panel-formulario" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.tecnorescate_grupo7.controller.FormularioController">
+
+    <Label fx:id="lblTitulo" styleClass="titulo-formulario" text="Nueva solicitud" />
+
+    <Label styleClass="seccion" text="Datos de la Solicitud" />
+    <GridPane hgap="10.0" vgap="6.0">
+        <columnConstraints>
+            <ColumnConstraints minWidth="110.0" prefWidth="110.0" />
+            <ColumnConstraints hgrow="ALWAYS" />
+        </columnConstraints>
+
+        <Label text="Tipo:" GridPane.rowIndex="0" />
+        <ComboBox fx:id="cmbTipo" maxWidth="Infinity" onAction="#onTipoSeleccionado" promptText="Seleccione..." GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Código:" GridPane.rowIndex="1" />
+        <TextField fx:id="txtCodigo" promptText="Ej: REC-0003" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Descripción:" GridPane.rowIndex="2" />
+        <TextField fx:id="txtDescripcion" promptText="Ej: Disco dañado" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Cant. equipos:" GridPane.rowIndex="3" />
+        <TextField fx:id="txtCantidad" promptText="Ej: 2" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Estado:" GridPane.rowIndex="4" />
+        <ComboBox fx:id="cmbEstado" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+    </GridPane>
+
+    <Separator />
+    <Label styleClass="seccion" text="Datos del Disco" />
+    <GridPane hgap="10.0" vgap="6.0">
+        <columnConstraints>
+            <ColumnConstraints minWidth="110.0" prefWidth="110.0" />
+            <ColumnConstraints hgrow="ALWAYS" />
+        </columnConstraints>
+
+        <Label text="Gigabytes:" GridPane.rowIndex="0" />
+        <TextField fx:id="txtGigabytes" promptText="Ej: 10" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Prioridad:" GridPane.rowIndex="1" />
+        <ComboBox fx:id="cmbPrioridad" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+    </GridPane>
+
+    <Separator />
+    <Label styleClass="seccion" text="Datos de la Memoria" />
+    <GridPane hgap="10.0" vgap="6.0">
+        <columnConstraints>
+            <ColumnConstraints minWidth="110.0" prefWidth="110.0" />
+            <ColumnConstraints hgrow="ALWAYS" />
+        </columnConstraints>
+
+        <Label text="Medio:" GridPane.rowIndex="0" />
+        <ComboBox fx:id="cmbMedio" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Entrega:" GridPane.rowIndex="1" />
+        <ComboBox fx:id="cmbEntrega" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+    </GridPane>
+
+    <Separator />
+    <Label styleClass="seccion" text="Solicitante" />
+    <ComboBox fx:id="cmbSolicitante" maxWidth="Infinity" promptText="Seleccione un solicitante..." />
+    <CheckBox fx:id="chkNuevoSolicitante" onAction="#onNuevoSolicitante" text="Registrar solicitante nuevo" />
+    <GridPane hgap="10.0" vgap="6.0">
+        <columnConstraints>
+            <ColumnConstraints minWidth="110.0" prefWidth="110.0" />
+            <ColumnConstraints hgrow="ALWAYS" />
+        </columnConstraints>
+
+        <Label text="Código:" GridPane.rowIndex="0" />
+        <TextField fx:id="txtCodSolicitante" promptText="Ej: ENT-0003" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Nombre:" GridPane.rowIndex="1" />
+        <TextField fx:id="txtNombreSolicitante" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Correo:" GridPane.rowIndex="2" />
+        <TextField fx:id="txtCorreoSolicitante" promptText="Ej: ana@correo.cl" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+    </GridPane>
+
+    <Label fx:id="lblError" styleClass="error" wrapText="true" />
+
+    <HBox spacing="10.0">
+        <Button fx:id="btnGuardar" maxWidth="Infinity" onAction="#onGuardar" styleClass="boton-principal" text="Guardar" HBox.hgrow="ALWAYS" />
+        <Button onAction="#onCancelar" text="Cancelar" />
+    </HBox>
+</VBox>
